@@ -1,1 +1,7 @@
 .DS_Store
+
+# Original high-resolution images
+/images/
+
+# Keep optimized website images
+!/web-images/
